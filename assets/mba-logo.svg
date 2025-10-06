@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-labelledby="title desc">
+  <title id="title">MBA Company Logo</title>
+  <desc id="desc">Stylised letter M formed by blue triangles with an orange diamond above them.</desc>
+  <rect width="500" height="500" fill="white"/>
+  <g fill="#0b3a86">
+    <path d="M92 306 250 120l158 186h-76l-82-99-82 99H92z"/>
+    <path d="M133 371h65l52-61 52 61h65l-117-139z"/>
+  </g>
+  <path d="M250 74 337 176h-59l-28-33-28 33h-59z" fill="#f26522"/>
+  <g fill="#0b3a86" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="96">
+    <text x="104" y="450">M B A</text>
+  </g>
+</svg>
