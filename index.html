@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Business Card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Vazirmatn:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand-pill">
+          <img id="brandLogo" class="brand-logo" src="assets/mba-logo.svg" alt="MBA Co. logo" />
+          <span id="companyNameTop" class="brand-name">MBA CO</span>
+        </div>
+        <div class="language-controls">
+          <span id="languageLabel" class="language-label">Language:</span>
+          <div class="language-buttons">
+            <button type="button" class="language-button is-active" data-locale="en">
+              English
+            </button>
+            <button type="button" class="language-button" data-locale="fa">فارسی</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="card" id="card" dir="ltr" data-locale="en">
+        <div class="card-glow"></div>
+
+        <section class="profile">
+          <div class="avatar-frame">
+            <img id="avatar" class="avatar" alt="Profile photo" />
+          </div>
+          <div class="identity">
+            <span class="eyebrow" id="companyName"></span>
+            <h1 id="name"></h1>
+            <p id="companyTagline" class="tagline"></p>
+            <p id="title" class="title"></p>
+            <p id="bio" class="bio"></p>
+          </div>
+        </section>
+
+        <section class="badge">
+          <div class="badge-card">
+            <img id="brandLogoBadge" class="badge-logo" src="assets/mba-logo.svg" alt="MBA Co. logo" />
+            <div>
+              <p id="badgeTitle" class="badge-title"></p>
+              <p id="badgeSubtitle" class="badge-subtitle"></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="links">
+          <h2 id="linksHeading">Connect with me</h2>
+          <ul id="linksList"></ul>
+        </section>
+
+        <section class="qr">
+          <h2 id="qrHeading" class="qr-heading">Scan &amp; connect</h2>
+          <div class="qr-wrapper">
+            <img id="qrImage" class="qr-image" alt="QR code leading to the digital card" />
+          </div>
+          <p id="qrCaption" class="qr-caption"></p>
+        </section>
+
+        <section class="footer">
+          <button type="button" id="copyButton">Copy link</button>
+          <p id="hint" class="hint">
+            Host this page on GitHub Pages, Netlify, or any static hosting provider and share the link with your network.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <template id="linkTemplate">
+      <li class="link-item">
+        <a target="_blank" rel="noopener" class="link" href="#">
+          <span class="label"></span>
+          <span class="value"></span>
+        </a>
+      </li>
+    </template>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

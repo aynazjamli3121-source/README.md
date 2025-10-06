@@ -1,0 +1,5 @@
+To publish your digital business card link:
+1. Open `config.js` and update each locale (`en`, `fa`, or any additional language you add). Every locale can have its own name, tagline, job badge, QR caption, and social links list.
+2. Replace the `avatar` URL and, if needed, the `brandLogo`, `shareUrl`, and `qrImage` values with your own assets so the card reflects your branding.
+3. Tweak button labels, hints, or localized copy for every language to match the tone you prefer.
+4. Upload the files to a static hosting provider (GitHub Pages, Netlify, Vercel, etc.) and share the `shareUrl` (or the hosted page) so everyone can access your polished digital card.
